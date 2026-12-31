@@ -1,10 +1,3 @@
-# app-ads.txt for litaim.com
-# Purpose: Declare authorized digital sellers for mobile apps published on Google Play.
-# Contact: stayylit@litaim.com
-#
-# When Google AdMob is enabled later, replace the example publisher ID below
-# with your real pub-xxxxxxxxxxxxxxxx ID from AdMob > Settings > Account information,
-# then uncomment the line (remove the leading "# ").
-#
-# Format:
+# app-ads.txt starter file for litaim.com
+# Replace pub-0000000000000000 with your real Google AdMob publisher ID and uncomment the line below when live:
 # google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lit Aim — Official Launchpad &amp; Android Apps</title>
+  <meta name="description" content="Official home of Lit Aim and Google Play Store apps by StayyLit. Support, builds, and legal documentation.">
+  <meta name="theme-color" content="#080A0C">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Lit Aim Home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-dot"></span>
+        </span>
+        <span>LIT AIM</span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        aria-label="Toggle navigation menu"
+      >
+        Menu
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#featured">Lit Aim</a></li>
+          <li><a href="#apps">Play Store Apps</a></li>
+          <li><a href="#builds">More Builds</a></li>
+          <li><a href="#support">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="featured" class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div class="status-badge">Official Launchpad · litaim.com</div>
+            <h1 class="hero-title">Built sharp. <span>Lit Aim.</span></h1>
+            <p class="hero-desc">
+              Central hub for Lit Aim, Google Play Store releases, and future standalone builds.
+              Direct support, clean policy links, and zero clutter.
+            </p>
+            <div class="hero-actions">
+              <a href="#apps" class="btn btn-primary">Google Play Apps</a>
+              <a href="#builds" class="btn btn-secondary">Browse More Builds</a>
+              <a href="#support" class="btn btn-ghost">Contact Support</a>
+            </div>
+          </div>
+
+          <aside class="hero-meta-panel" aria-label="Site metadata">
+            <h2 class="meta-panel-title">System Status</h2>
+            <ul class="meta-list">
+              <li>
+                <span class="meta-key">Domain</span>
+                <span class="meta-val accent">litaim.com</span>
+              </li>
+              <li>
+                <span class="meta-key">Flagship Build</span>
+                <span class="meta-val">Lit Aim</span>
+              </li>
+              <li>
+                <span class="meta-key">Distribution</span>
+                <span class="meta-val">Google Play Store</span>
+              </li>
+              <li>
+                <span class="meta-key">Support</span>
+                <span class="meta-val">stayylit@litaim.com</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Distribution</p>
+            <h2 class="section-title">Google Play Store Apps</h2>
+            <p class="section-subtitle">
+              Official Android releases published under litaim.com with transparent privacy and terms documentation.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="app-card">
+            <div class="card-top">
+              <span class="card-tag live">Featured</span>
+              <span class="card-tag">Android</span>
+            </div>
+            <h3 class="card-title">Lit Aim</h3>
+            <p class="card-desc">
+              Flagship Lit Aim release built for speed, precision, and minimal overhead.
+              Google Play listing URL will appear here upon public rollout.
+            </p>
+            <div class="card-actions">
+              <a href="#support" class="btn btn-primary btn-sm">Request Updates</a>
+              <a href="privacy.html" class="btn btn-ghost btn-sm">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div class="card-top">
+              <span class="card-tag">Upcoming</span>
+              <span class="card-tag">Android</span>
+            </div>
+            <h3 class="card-title">Play Store Release Slot</h3>
+            <p class="card-desc">
+              Future Android utilities and companion releases will deploy directly into this section
+              alongside verified store links and changelogs.
+            </p>
+            <div class="card-actions">
+              <a href="#builds" class="btn btn-secondary btn-sm">View Builds Grid</a>
+              <a href="terms.html" class="btn btn-ghost btn-sm">Terms of Service</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="builds" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Registry</p>
+            <h2 class="section-title">More Builds</h2>
+            <p class="section-subtitle">
+              Dynamically loaded from <code>js/projects.js</code>. Add entries there to append new project buttons without modifying HTML.
+            </p>
+          </div>
+
+          <div id="builds-filter-bar" class="filter-bar" role="group" aria-label="Filter builds by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="android" aria-pressed="false">Android</button>
+            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+          </div>
+        </div>
+
+        <div id="more-builds-grid" class="builds-grid" aria-live="polite">
+          <noscript>
+            <div class="empty-state">Enable JavaScript to load the interactive builds directory from js/projects.js.</div>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section">
+      <div class="container">
+        <div class="support-panel">
+          <div class="support-copy">
+            <p class="section-eyebrow">Direct Contact</p>
+            <h2>Support</h2>
+            <p>
+              For bug reports, Play Store app questions, privacy requests, or general inquiries, contact Lit Aim support directly.
+            </p>
+          </div>
+
+          <div class="support-actions">
+            <span class="email-chip">stayylit@litaim.com</span>
+            <a href="mailto:stayylit@litaim.com" class="btn btn-primary btn-sm">Email Support</a>
+            <button type="button" id="copy-email-btn" class="btn btn-secondary btn-sm">Copy Email</button>
+            <span id="copy-email-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="current-year">2026</span> Lit Aim (litaim.com). All rights reserved.</div>
+      <div class="footer-links">
+        <a href="privacy.html">privacy.html</a>
+        <a href="terms.html">terms.html</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
