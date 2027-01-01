@@ -27,8 +27,8 @@ window.LITAIM_PROJECTS = [
     name: "ForgeEvolution",
     category: "android",
     status: "In Progress",
-    description: "Google Play Store Android app currently in development.",
-    url: "#apps",
+    description: "ForgeEvolution development updates, benchmark comparisons and versioned changelogs.",
+    url: "forgeevolution.html",
     external: false
   },
   {
