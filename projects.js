@@ -6,8 +6,8 @@
  * Fields:
  *   id          {string}  Unique slug
  *   name        {string}  Button/tile title
- *   category    {string}  Filter category ("android" | "desktop" | "tools" | "web")
- *   status      {string}  Display status ("Live" | "In Development" | "Planned")
+ *   category    {string}  Filter category ("pc / windows" | "android" | "desktop" | "tools" | "web")
+ *   status      {string}  Display status ("Live" | "Beta Ready" | "Active" | "In Progress" | "Planned")
  *   description {string}  Short one-line summary
  *   url         {string}  Destination URL (use "" if not published yet)
  *   external    {boolean} Open in new tab if true
@@ -16,10 +16,19 @@ window.LITAIM_PROJECTS = [
   {
     id: "lit-aim",
     name: "Lit Aim",
+    category: "pc / windows",
+    status: "Beta Ready",
+    description: "Custom PC-only software shippable in beta stage. Built for Windows; not a mobile app.",
+    url: "#software",
+    external: false
+  },
+  {
+    id: "forge-evolution",
+    name: "ForgeEvolution",
     category: "android",
-    status: "In Development",
-    description: "Flagship mobile build focused on fast controls, clean feedback, and zero bloat.",
-    url: "#featured",
+    status: "In Progress",
+    description: "Google Play Store Android app currently in development.",
+    url: "#apps",
     external: false
   },
   {
@@ -63,7 +72,7 @@ window.LITAIM_PROJECTS = [
     name: "Next Build Slot",
     category: "tools",
     status: "Planned",
-    description: "Reserved slot for the next utility or companion tool added via js/projects.js.",
+    description: "Reserved slot for the next utility or companion tool added via projects.js.",
     url: "",
     external: false
   }
