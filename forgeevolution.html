@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080A0C">
+<title>ForgeEvolution | lit aim development</title>
+<meta name="description" content="ForgeEvolution development history, measured benchmarks and changelogs.">
+<link rel="stylesheet" href="styles.css">
+<style>.fe{max-width:1100px;margin:0 auto;padding:48px 24px 64px}.fe h2{margin:32px 0 12px}.fe p,.fe li{color:var(--text-secondary)}.fe-nav{display:flex;gap:12px;flex-wrap:wrap}.fe-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0}.fe-stat,.fe-box{background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:18px}.fe-stat strong{font-size:1.7rem;color:var(--accent);display:block}.fe-stat span{color:var(--text-secondary)}.fe-release{display:grid;grid-template-columns:130px 1fr;gap:18px;border-bottom:1px solid var(--border-subtle);padding:20px 0}.fe-release strong{color:var(--accent);font-family:var(--font-mono)}.fe-release small{display:block;color:var(--text-secondary)}.fe-release h3,.fe-release p{margin:0 0 6px}.fe-section{scroll-margin-top:78px}.site-header{height:auto;min-height:64px}.nav-inner{min-height:64px}.fe-note{font-size:.9rem}.fe-box{margin-bottom:16px}.fe-box ul{padding-left:20px}.fe-box li{margin:8px 0}@media(max-width:600px){.fe{padding:30px 16px}.fe-release{grid-template-columns:1fr;gap:6px}.fe-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.fe-stat{padding:12px}.fe-nav{font-size:.82rem}.nav-inner{padding:8px 16px;flex-wrap:wrap}}</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container nav-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark" aria-hidden="true">
+<span class="brand-dot">
+</span>
+</span>LIT AIM</a>
+<nav class="fe-nav" aria-label="ForgeEvolution navigation">
+<a href="index.html#apps">Apps</a>
+<a href="#benchmarks">Benchmarks</a>
+<a href="#changelog">Changelog</a>
+</nav>
+</div>
+</header>
+<main class="fe">
+<div class="status-badge">Android development · build 0.20</div>
+<h1 class="hero-title">Forge<span>Evolution</span>
+</h1>
+<p class="hero-desc">Forge equipment, evolve through the ages and build your own combat style. Follow the development journey from the original prototype to the current private browser playtest.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#changelog">Release history</a>
+<a class="btn btn-secondary" href="index.html#support">Request updates</a>
+<a class="btn btn-ghost" href="privacy.html">Privacy policy</a>
+</div>
+<p class="fe-note">In development for Android. Google Play production release is pending; the current test builds are not a public store release.</p>
+<div class="fe-stats">
+<div class="fe-stat">
+<strong>385</strong>
+<span>Named gear designs</span>
+</div>
+<div class="fe-stat">
+<strong>35</strong>
+<span>Hatchable pets</span>
+</div>
+<div class="fe-stat">
+<strong>140</strong>
+<span>Research ranks</span>
+</div>
+<div class="fe-stat">
+<strong>18</strong>
+<span>Spells</span>
+</div>
+</div>
+<section id="benchmarks" class="fe-section">
+<p class="section-eyebrow">Development benchmarks</p>
+<h2>Progress since v0</h2>
+<div class="fe-box">
+<h3>v0 vs. 0.17 — controlled comparison</h3>
+<ul>
+<li>Companions: 3 to 35 (11.7×); dungeons: 2 to 5 (2.5×); pass tiers: 10 to 70 (7×).</li>
+<li>0 to 12 universal gear attributes, up to five per item; 0 to 140 research ranks; 360 named gear designs at 0.17.</li>
+<li>Nominal simulation interval: 900 ms to 520 ms (42% shorter; not FPS).</li>
+<li>Median local UI ready: 39.9 ms to 242 ms; load complete: 43.5 ms to 299.9 ms. Bundle increased from 23,999 to 4,036,800 bytes as art and systems expanded.</li>
+<li>All 18 runs passed startup without JavaScript errors or horizontal overflow.</li>
+</ul>
+<p class="fe-note">Chrome 159 desktop local-file tests, nine fresh contexts per version (three at each 320/390/412px width). Not network load or physical Android performance.</p>
+</div>
+<div class="fe-box">
+<h3>Other measured milestones</h3>
+<ul>
+<li>0.12 to 0.13: paused approach transitions fell from 209 of 318 (66%) to 0 of 328 (0%) in one 390px desktop frame sample. v0 did not have distance-aware movement.</li>
+<li>0.11: unboosted full Divine gear starts above 1 trillion power; level 260 was deliberately slowed from 777 to approximately 20,361 modeled wins.</li>
+<li>0.17: 360 distinct gear icons rendered and new gear controls fit at 320, 390 and 412px without scrolling.</li>
+<li>0.19: 385 gear designs, including 25 fantasy guns; 40 matched bow/gun simulation traces were identical.</li>
+</ul>
+<p class="fe-note">Feature counts and simulations are not device-performance benchmarks; physical Android performance and production signing remain unverified.</p>
+</div>
+</section>
+<section id="changelog" class="fe-section">
+<p class="section-eyebrow">Release history</p>
+<h2>Versioned changelog</h2>
+<p>Latest first. These are archived development milestones and private playtests, not public Google Play releases.</p>
+<article class="fe-release">
+<div>
+<strong>0.20</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Pet Den entry clarity</h3>
+<p>Pet Den entry and sweep require one dungeon key, never eggs. Both award an egg on success. Verified all five white wolf forms are companions only.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.19</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Fantasy firearms</h3>
+<p>25 original fictional gun designs from Modern through Divine, bringing equipment designs to 385. Actual held art, recoil and projectiles; ranged damage and cadence match bows.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.18</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Spellbook and dungeon effects</h3>
+<p>18 spells including 15 random rune discoveries across five rarities, timed discovery, duplicate ranks and actual combat effects. Each of five dungeons has bespoke ambient, strike and victory effects.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.17</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Equipment variety and Forge reveal</h3>
+<p>360 named equipment designs across eight ages, including five sword and five bow designs per era. New gear visibly appears with quick equip, sell and dismantle controls, without scrolling.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.16</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Companion collection</h3>
+<p>35 pets, seven per rarity, plus individual levels and hatching odds. Five white wolf forms: White Wolf Pup, Frostbound White Wolf, Moonfang White Wolf, Aurora White Wolf and Eternal White Wolf. Unique pet art and equipped animations.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.15</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Armor and tactical attributes</h3>
+<p>Separate armor rating and mitigation; 12 universal attributes including bonus armor, penetration, block, skill haste and wound. Guaranteed rolls scale from one in Primitive to five in Divine; HP unchanged.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.14</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Gear attributes and enhancements</h3>
+<p>Seven functional percentage attributes with up to five unique rolls per item; Modern+ gear enhancement uses gold and same-era salvage materials, timed upgrades and gem acceleration.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.13</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Fluid combat animation</h3>
+<p>Continuous movement, distance-linked footfalls, synchronized arrow impacts and wave transitions; removed combat role labels.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.12</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Distance-aware combat</h3>
+<p>Melee fighters close the gap before striking; bows attack from distance. Story, dungeons, world boss and PvP use real positions and weapon-matched visuals.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.11</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Trillion-power progression</h3>
+<p>Separated age power bands, meaningful item level and quality up to level 300, minimum Divine set above 1 trillion power; slower early leveling, waves and Forge upgrades.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.10</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Research disciplines</h3>
+<p>Four connected research trees, 28 nodes and 140 ranks, prerequisites, gold costs, real timers and gem acceleration.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.9</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Progression, dungeons and pets</h3>
+<p>Slower leveling, scalable gear sales, level-gated dungeons, separate mount-ticket trail, gold-and-hammer-only mine, five egg rarities and hatching accelerators. Improved bow arm and eight arrow designs.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.8</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Combat art and Ember Pass</h3>
+<p>Reworked walking, bow draw/release and equipped armor, updated 70-tier Ember Pass, Ashcourser mount and long-term Divine progression.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.7.1</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Seasonal progression freedom</h3>
+<p>Removed calendar caps and expiry gates across 70 tiers and seven chapters; preserved existing claims and progress.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.7</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Ashfall season prototype</h3>
+<p>70-tier pass, seven chapters and four cosmetic wardrobe sets.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.6</strong>
+<small>Jan 1, 2027</small>
+</div>
+<div>
+<h3>Bows and combat motion</h3>
+<p>Bows, volleys, articulated SVG motion, projectile/spell effects, pet/mount attack cues and eight-era Forge lookbook.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.5</strong>
+<small>Dec 31, 2026</small>
+</div>
+<div>
+<h3>Equipped weapon animation</h3>
+<p>Eight era sword designs with hand-attached grips, grounded strikes, recovery, counterattacks and contact-timed hits, mounted and unarmed combat.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.4</strong>
+<small>Dec 31, 2026</small>
+</div>
+<div>
+<h3>Painted world</h3>
+<p>16 painted actors, 36 icons, five landscapes, bundled fonts and formation-targeted hit feedback.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.3</strong>
+<small>Dec 30, 2026</small>
+</div>
+<div>
+<h3>Activities and social features</h3>
+<p>Daily orders and achievements, clan rally, Star Ruins/Hammer Mine, expedition depth and sweeps, hatchery, Workshop research, skill training, saddles, rankings, friend views, gear critical hits and Ash King art.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>0.2</strong>
+<small>Dec 30, 2026</small>
+</div>
+<div>
+<h3>Illustrated campaign</h3>
+<p>Automatic scrolling campaign, formations of up to four enemies, social/profile views and illustrated controls.</p>
+</div>
+</article>
+<article class="fe-release">
+<div>
+<strong>v0 (alpha 0.1)</strong>
+<small>Dec 30, 2026</small>
+</div>
+<div>
+<h3>First playable prototype</h3>
+<p>Original preserved family alpha: eight eras and gear slots, three companions, forge/equip and timed upgrades, manual-start story, two expeditions, saved-defense arena prototype, shared Ash King, clan/chat and 10-tier simulated pass.</p>
+</div>
+</article>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<div>&copy; 2027 Lit Aim (litaim.com)</div>
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+</div>
+</div>
+</footer>
+</body>
+</html>
