@@ -18,8 +18,8 @@ window.LITAIM_PROJECTS = [
     name: "Lit Aim",
     category: "pc / windows",
     status: "Beta Ready",
-    description: "Custom PC-only software shippable in beta stage. Built for Windows; not a mobile app.",
-    url: "#software",
+    description: "Windows beta development history, verification benchmarks and versioned changelogs.",
+    url: "litaim.html",
     external: false
   },
   {
