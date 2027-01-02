@@ -26,8 +26,8 @@ window.LITAIM_PROJECTS = [
     id: "forge-evolution",
     name: "ForgeEvolution",
     category: "android",
-    status: "In Progress",
-    description: "ForgeEvolution development updates, benchmark comparisons and versioned changelogs.",
+    status: "Beta",
+    description: "Limited web beta with personal invitation links; release history and benchmarks. Google Play release pending.",
     url: "forgeevolution.html",
     external: false
   },
