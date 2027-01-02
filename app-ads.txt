@@ -1,3 +1,3 @@
-# app-ads.txt starter file for litaim.com
-# Replace pub-0000000000000000 with your real Google AdMob publisher ID and uncomment the line below when live:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# Authorized sellers for ForgeEvolution on litaim.com
+# Google AdMob publisher entry supplied by AdMob.
+google.com, pub-4077934725929833, DIRECT, f08c47fec0942fa0
